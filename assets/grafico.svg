@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect width="760" height="380" rx="18" fill="#161104"/>
+<text x="40" y="42" fill="#f4f6fb" font-family="sans-serif" font-size="19" font-weight="700">Trip cost breakdown (demo trip)</text>
+<rect x="48.0" y="118.1" width="154.0" height="201.9" rx="8" fill="#facc15"/>
+<text x="125.0" y="110.1" fill="#facc15" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$198</text>
+<text x="125.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">fuel</text>
+<rect x="218.0" y="281.9" width="154.0" height="38.1" rx="8" fill="#fb923c"/>
+<text x="295.0" y="273.9" fill="#facc15" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$37</text>
+<text x="295.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">tolls</text>
+<rect x="388.0" y="80.0" width="154.0" height="240.0" rx="8" fill="#facc15"/>
+<text x="465.0" y="72.0" fill="#facc15" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$235</text>
+<text x="465.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">total</text>
+<rect x="558.0" y="240.0" width="154.0" height="80.0" rx="8" fill="#fb923c"/>
+<text x="635.0" y="232.0" fill="#facc15" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">$78</text>
+<text x="635.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">per person</text>
+</svg>
