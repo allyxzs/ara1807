@@ -1,0 +1,14 @@
+{
+  "distance_km": 420,
+  "consumption_km_l": 12.5,
+  "fuel_price": 5.89,
+  "tolls": [
+    12.4,
+    9.8,
+    15.2
+  ],
+  "passengers": 3,
+  "tank_l": 45,
+  "current_fuel_l": 18,
+  "avg_speed_kmh": 90
+}
